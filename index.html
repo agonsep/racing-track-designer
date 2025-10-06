@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Racing Track Designer</title>
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-draw@1.0.4/dist/leaflet.draw.css" />
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏁 Racing Track Designer</h1>
+            <div class="search-container">
+                <input 
+                    type="text" 
+                    id="trackSearch" 
+                    placeholder="Enter racing track name (e.g., Circuit of the Americas, High Plains Raceway)"
+                    autocomplete="off"
+                />
+                <button id="searchBtn">Search Track</button>
+            </div>
+            <div class="controls">
+                <button id="drawBtn" class="control-btn">✏️ Draw Track</button>
+                <button id="editBtn" class="control-btn">🔧 Edit Track</button>
+                <button id="clearBtn" class="control-btn">🗑️ Clear Track</button>
+                <button id="saveBtn" class="control-btn">💾 Save Design</button>
+                <button id="loadBtn" class="control-btn">📂 Load Design</button>
+            </div>
+        </div>
+        
+        <div id="map"></div>
+        
+        <div class="info-panel">
+            <div id="trackInfo" class="track-info">
+                <p>Enter a racing track name and click "Search Track" to begin</p>
+            </div>
+            <div id="instructions" class="instructions">
+                <h3>Instructions:</h3>
+                <ul>
+                    <li><strong>Search:</strong> Enter a track name and click search</li>
+                    <li><strong>Draw:</strong> Click "Draw Track" then click on the map to create points</li>
+                    <li><strong>Edit:</strong> Click "Edit Track" to modify existing track points</li>
+                    <li><strong>Complete:</strong> Double-click or click the first point to close the track</li>
+                    <li><strong>Save/Load:</strong> Save your design to browser storage or load previous designs</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet-draw@1.0.4/dist/leaflet.draw.js"></script>
+    
+    <script src="app.js"></script>
+</body>
+</html>
